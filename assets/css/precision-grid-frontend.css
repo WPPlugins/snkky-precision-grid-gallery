@@ -1,0 +1,191 @@
+/* Precision Grid — Frontend styles. */
+
+/* Grid layout */
+.precision-grid-container {
+	display: grid;
+}
+
+.precision-grid-cols-1 {
+	grid-template-columns: repeat(1, 1fr);
+}
+
+.precision-grid-cols-2 {
+	grid-template-columns: repeat(2, 1fr);
+}
+
+.precision-grid-cols-3 {
+	grid-template-columns: repeat(3, 1fr);
+}
+
+.precision-grid-cols-4 {
+	grid-template-columns: repeat(4, 1fr);
+}
+
+.precision-grid-cols-5 {
+	grid-template-columns: repeat(5, 1fr);
+}
+
+.precision-grid-cols-6 {
+	grid-template-columns: repeat(6, 1fr);
+}
+
+/* Stack images vertically on mobile. */
+@media (max-width: 768px) {
+	.precision-grid-mobile-stack {
+		grid-template-columns: 1fr;
+	}
+}
+
+/* Image aspect ratio frame */
+[class*="precision-grid-ratio-"] figure {
+	position: relative;
+	overflow: hidden;
+	aspect-ratio: 1 / 1;
+	margin: 0;
+	width: 100%;
+	height: 100%;
+}
+
+/* !important is required to reliably override theme defaults. */
+[class*="precision-grid-ratio-"] figure img {
+	position: absolute;
+	inset: 0;
+	width: 100% !important;
+	height: 100% !important;
+	object-fit: cover;
+	cursor: pointer;
+}
+
+.precision-grid-ratio-16x9 figure {
+	aspect-ratio: 16 / 9;
+}
+
+.precision-grid-ratio-5x3 figure {
+	aspect-ratio: 5 / 3;
+}
+
+.precision-grid-ratio-3x2 figure {
+	aspect-ratio: 3 / 2;
+}
+
+.precision-grid-ratio-4x3 figure {
+	aspect-ratio: 4 / 3;
+}
+
+.precision-grid-ratio-1x1 figure {
+	aspect-ratio: 1 / 1;
+}
+
+.precision-grid-ratio-4x5 figure {
+	aspect-ratio: 4 / 5;
+}
+
+.precision-grid-ratio-3x4 figure {
+	aspect-ratio: 3 / 4;
+}
+
+/* Lightbox modal */
+.precision-grid-modal {
+	display: flex;
+	position: fixed;
+	z-index: 2000;
+	inset: 0;
+	background-color: rgba(0, 0, 0, 0.4);
+	justify-content: center;
+	align-items: center;
+	opacity: 0;
+	visibility: hidden;
+	transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.precision-grid-modal.is-active {
+	opacity: 1;
+	visibility: visible;
+}
+
+.precision-grid-modal .precision-grid-modal__content {
+	max-width: 90%;
+	max-height: 90vh;
+	object-fit: contain;
+	transform: scale(0.95);
+	transition: transform 0.3s ease;
+}
+
+.precision-grid-modal.is-active .precision-grid-modal__content {
+	transform: scale(1);
+}
+
+.precision-grid-modal .precision-grid-modal__close {
+	position: absolute;
+	top: 20px;
+	right: 25px;
+	color: #fff;
+	font-size: 35px;
+	font-weight: bold;
+	cursor: pointer;
+	line-height: 1;
+}
+
+.precision-grid-modal .precision-grid-modal__prev,
+.precision-grid-modal .precision-grid-modal__next {
+	position: absolute;
+	top: 50%;
+	transform: translateY(-50%);
+	color: #fff;
+	font-size: 60px;
+	font-weight: bold;
+	cursor: pointer;
+	line-height: 1;
+	/* Arrows stay above the image (last DOM child). */
+	z-index: 1;
+}
+
+.precision-grid-modal .precision-grid-modal__prev {
+	left: 25px;
+}
+
+.precision-grid-modal .precision-grid-modal__next {
+	right: 25px;
+}
+
+/* Mobile: shrink the arrows so they never cover the image. */
+@media (max-width: 768px) {
+	.precision-grid-modal .precision-grid-modal__content {
+		max-width: 80%;
+	}
+
+	.precision-grid-modal .precision-grid-modal__prev,
+	.precision-grid-modal .precision-grid-modal__next {
+		font-size: 36px;
+	}
+
+	.precision-grid-modal .precision-grid-modal__prev {
+		left: 10px;
+	}
+
+	.precision-grid-modal .precision-grid-modal__next {
+		right: 10px;
+	}
+}
+
+.precision-grid-modal .precision-grid-modal__counter {
+	position: absolute;
+	bottom: 25px;
+	left: 50%;
+	transform: translateX(-50%);
+	color: #fff;
+	font-size: 16px;
+	line-height: 1;
+}
+
+.precision-grid-modal button {
+	background: transparent;
+	border: 0;
+	padding: 0;
+	font-family: inherit;
+}
+
+.precision-grid-modal button:focus-visible {
+	outline: 2px solid #fff;
+	outline-offset: 2px;
+}

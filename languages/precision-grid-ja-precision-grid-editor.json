@@ -1,0 +1,43 @@
+{
+    "translation-set": true,
+    "domain": "snkky-precision-grid-gallery",
+    "locale_data": {
+        "snkky-precision-grid-gallery": {
+            "": {
+                 "domain": "snkky-precision-grid-gallery",
+                "lang": "ja",
+                "plural-forms": "nplurals=1; plural=0;"
+            },
+            "Columns": [
+                "列数"
+            ],
+            "Remove image": [
+                "画像を削除"
+            ],
+            "The grid can hold a maximum of 20 images. Extra images were not added.": [
+                "グリッドには最大20枚の画像を配置できます。それを超える画像は追加されませんでした。"
+            ],
+            "Grid Settings": [
+                "グリッド設定"
+            ],
+            "Stack Vertically on Mobile": [
+                "モバイルで縦にスタック"
+            ],
+            "Spacing": [
+                "間隔"
+            ],
+            "Image Settings": [
+                "画像設定"
+            ],
+            "Aspect Ratio": [
+                "アスペクト比"
+            ],
+            "1 : 1 (Square)": [
+                "1 : 1（正方形）"
+            ],
+            "Add image": [
+                "画像を追加"
+            ]
+        }
+    }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "precision-grid/gallery",
+  "title": "SNKKY Precision Grid Gallery",
+  "editorScript": "file:./assets/js/precision-grid-editor.min.js",
+  "editorStyle": "file:./assets/css/precision-grid-editor.min.css",
+  "category": "media",
+  "icon": "grid-view",
+  "description": "A lightweight grid container block for image galleries: up to 6 columns, aspect ratio presets, adjustable spacing and a built-in lightbox.",
+  "keywords": [
+    "gallery",
+    "grid",
+    "image block"
+  ],
+  "textdomain": "snkky-precision-grid-gallery",
+  "apiVersion": 3,
+  "attributes": {
+    "images": {
+      "type": "array",
+      "default": []
+    },
+    "columns": {
+      "type": "number",
+      "default": 3
+    },
+    "aspectRatio": {
+      "type": "string",
+      "default": "3x2"
+    },
+    "gap": {
+      "type": "number",
+      "default": 16
+    },
+    "mobileStack": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "example": {
+    "attributes": {
+      "columns": 2,
+      "images": [
+        { "id": 0, "url": "https://s.w.org/images/core/5.3/Glacial_lakes%2C_Bhutan.jpg", "alt": "" },
+        { "id": 0, "url": "https://s.w.org/images/core/5.3/Sediment_off_the_Yucatan_Peninsula.jpg", "alt": "" }
+      ]
+    },
+    "innerBlocks": []
+  },
+  "supports": {
+    "html": false
+  }
+}

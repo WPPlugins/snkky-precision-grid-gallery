@@ -1,0 +1,25 @@
+{
+    "translation-set": true,
+    "domain": "snkky-precision-grid-gallery",
+    "locale_data": {
+        "snkky-precision-grid-gallery": {
+            "": {
+                 "domain": "snkky-precision-grid-gallery",
+                "lang": "ja",
+                "plural-forms": "nplurals=1; plural=0;"
+            },
+            "Image lightbox": [
+                "画像ライトボックス"
+            ],
+            "Close lightbox": [
+                "ライトボックスを閉じる"
+            ],
+            "Previous image": [
+                "前の画像"
+            ],
+            "Next image": [
+                "次の画像"
+            ]
+        }
+    }
+}
